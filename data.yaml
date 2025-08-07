@@ -1,0 +1,15 @@
+path: ../datasets/roboflow
+
+train: dataset\train\images
+val: dataset\valid\images
+test: dataset\test\images
+
+names: 
+  0: drinking
+  1: hair and makeup
+  2: operating the radio
+  3: reaching behind
+  4: safe driving
+  5: talking on the phone
+  6: talking to passenger
+  7: texting
